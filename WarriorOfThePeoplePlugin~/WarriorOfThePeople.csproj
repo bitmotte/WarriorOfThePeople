@@ -32,6 +32,8 @@
     <Reference Include="lib/UnityEngine.AssetBundleModule.dll" />
     <Reference Include="lib/Unity.ResourceManager.dll" />
     <Reference Include="lib/Unity.InputSystem.dll" />
+
+    <EmbeddedResource Include="resources/main.bundle" />
   </ItemGroup>
   
   <ItemGroup Condition="'$(TargetFramework.TrimEnd(`0123456789`))' == 'net'">

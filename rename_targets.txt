@@ -1,4 +1,0 @@
-NewWarriorOfThePeopleName
-NewWarriorOfThePeopleFullName
-NewAuthorFullName
-NewAuthorName
