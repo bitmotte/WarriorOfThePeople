@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e07e7aa04a3dcfacc826789b2d1e8174, type: 3}
+  m_Name: Warrior Bestiary
+  m_EditorClassIdentifier: 
+  identifier: warriorofthepeople.warrior
+  spawnableObjectType: 1
+  unlockableType: 0
+  sandboxOnly: 0
+  objectName: Warrior of the People
+  type: Machine
+  description: lalalalala
+  strategy: boobooboobooboo
+  gameObject: {fileID: 3080245137567415546, guid: eaf45763dbb11f0ceaa7abf3d255d1d4, type: 3}
+  preview: {fileID: 7496875929329294652, guid: 178d45dd1247ea063b8062c63047b9a2, type: 3}
+  iconKey: warriorofthepeople.warriorico
+  gridIcon: {fileID: 21300000, guid: 0523ca09716b07df1bf2ad9950b1082b, type: 3}
+  backgroundColor: {r: 0, g: 0, b: 0, a: 0}
+  enemyType: 35
+  fullEnemyComponent: 0
+  spawnableType: 0
+  armOffset: {x: 0, y: 0, z: 0}
+  armRotationOffset: {x: 0, y: 0, z: 0}
+  menuOffset: {x: 0, y: 0, z: 0}
+  menuScale: {x: 0, y: 0, z: 0}
+  spawnOffset: 0
+  isWater: 0
+  triggerOnly: 0
+  alwaysKinematic: 0
+  defaultSettings: []
